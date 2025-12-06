@@ -1,0 +1,177 @@
+### Java ###
+*.class
+*.jar
+*.war
+*.ear
+*.zip
+*.tar.gz
+*.rar
+*.log
+
+### Maven ###
+target/
+pom.xml.tag
+pom.xml.releaseBackup
+pom.xml.versionsBackup
+pom.xml.next
+release.properties
+dependency-reduced-pom.xml
+buildNumber.properties
+.mvn/timing.properties
+.mvn/wrapper/maven-wrapper.jar
+
+### Spring Boot ###
+*.log
+application-*.yml
+application-*.yaml
+application-*.properties
+
+### Gradle (if used) ###
+.gradle
+build/
+!gradle/wrapper/gradle-wrapper.jar
+!**/src/main/**/build/
+!**/src/test/**/build/
+
+### IntelliJ IDEA ###
+.idea/
+*.iws
+*.iml
+*.ipr
+out/
+!**/src/main/**/out/
+!**/src/test/**/out/
+
+### Eclipse ###
+.apt_generated
+.classpath
+.factorypath
+.project
+.settings
+.springBeans
+.sts4-cache
+bin/
+!**/src/main/**/bin/
+!**/src/test/**/bin/
+
+### NetBeans ###
+/nbproject/private/
+/nbbuild/
+/dist/
+/nbdist/
+/.nb-gradle/
+
+### VS Code ###
+.vscode/
+*.code-workspace
+.history/
+
+### macOS ###
+.DS_Store
+.AppleDouble
+.LSOverride
+Icon
+._*
+.DocumentRevisions-V100
+.fseventsd
+.Spotlight-V100
+.TemporaryItems
+.Trashes
+.VolumeIcon.icns
+.com.apple.timemachine.donotpresent
+
+### Windows ###
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+*.stackdump
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.cab
+*.msi
+*.msix
+*.msm
+*.msp
+*.lnk
+
+### Linux ###
+*~
+.fuse_hidden*
+.directory
+.Trash-*
+.nfs*
+
+### Docker ###
+# Exclude docker volumes and generated data
+mysql-data/
+redis-data/
+kafka-data/
+zookeeper-data/
+
+### Logs ###
+logs/
+*.log
+log/
+
+### Environment Files ###
+.env
+.env.local
+.env.*.local
+*.env
+
+### Sensitive Information ###
+# Configuration files with passwords
+**/application-secret.yml
+**/application-secret.yaml
+**/application-secret.properties
+secrets/
+credentials/
+
+### Test Results ###
+test_results.txt
+test_final.txt
+final_success.txt
+payment_logs.txt
+
+### Temporary Files ###
+*.tmp
+*.temp
+*.swp
+*.swo
+*~
+.*.sw?
+
+### Node (if frontend added later) ###
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+package-lock.json
+yarn.lock
+
+### Backup Files ###
+*.bak
+*.backup
+*.old
+
+### Database Files ###
+*.db
+*.sqlite
+*.sqlite3
+
+### Coverage Reports ###
+coverage/
+*.lcov
+.nyc_output/
+
+### Build Artifacts ###
+dist/
+build/
+*.class
+
+### Other ###
+.factorypath
+.recommenders/
+.metadata/
+RemoteSystemsTempFiles/
